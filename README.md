@@ -1,5 +1,7 @@
 # Práctica 7 - API de productos con MongoDB
 
+> **Nota:** este repositorio se subió a GitHub después de la entrega porque, por un error, no se había publicado a tiempo. El código es el mismo de la entrega original.
+
 Continuación de la Práctica 6. Quité el arreglo en memoria y ahora los productos se guardan en MongoDB (base de datos `tienda`, colección `productos`) usando Mongoose. Los datos ya no se pierden al reiniciar el servidor.
 
 ## Cómo ejecutar
